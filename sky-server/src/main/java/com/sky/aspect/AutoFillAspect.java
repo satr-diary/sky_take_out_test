@@ -46,7 +46,7 @@ public class AutoFillAspect {
 
         if(operationType == OperationType.INSERT) {
             Method setUpdateTime = entity.getClass().getDeclaredMethod("setUpdateTime",LocalDateTime.class);
-            Method setUpdateUser = entity.getClass().getDeclaredMethod("setUpdateuser",Long.class);
+            Method setUpdateUser = entity.getClass().getDeclaredMethod("setUpdateUser",Long.class);
             Method setCreateTime = entity.getClass().getDeclaredMethod("setCreateTime", LocalDateTime.class);
             Method setCreateUser = entity.getClass().getDeclaredMethod("setCreateUser",Long.class);
 
